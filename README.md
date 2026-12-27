@@ -10,7 +10,9 @@
 
 Welcome to the official repository for the **XPACE Dance School** landing page. This project is a modern, high-performance web application designed to showcase the school's premium brand, urban aesthetics, and vision for the future of dance.
 
-**Live Demo:** [https://xpace-premium-96518327-b22be.web.app](https://xpace-premium-96518327-b22be.web.app)
+**Live Demo:** [https://xpace-company.vercel.app](https://xpace-company.vercel.app)
+
+**Portfolio context:** AI-assisted development of a responsive brand website for a real dance school, focused on class schedules, presentation and lead capture. [Selected projects](https://github.com/jonathanfferreira/jonathanfferreira/blob/main/PROJECTS.md).
 
 ## 🚀 About The Project
 
@@ -49,8 +51,8 @@ Follow these steps to set up the project locally on your machine.
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/jonathanfferreira/xpace-landing-page.git
-    cd xpace-landing-page
+    git clone https://github.com/jonathanfferreira/xpace-company.git
+    cd xpace-company
     ```
 
 2.  **Install dependencies**
